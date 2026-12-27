@@ -1,0 +1,19 @@
+:root {
+  --font: "Montserrat", sans-serif;
+
+  /* Text styles */
+  --h1-color: #ffffff;
+  --h1-font-weight: heavy;
+
+  --h2-color: #3a3a3b;
+  --h2-font-weight: bold;
+
+  --h3-color: var(--h2-color);
+  --h3-font-weight: semibold;
+
+  --p-font-weight: normal;
+
+  /* Icons styles */
+  --icon-color-display: #315b92;
+  --icon-color-inline: #3a3a3b;
+}
